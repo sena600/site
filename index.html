@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sena Sağlam — Grafik Tasarımcı</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">senasaglam<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#hakkimda">Hakkımda</a></li>
+      <li><a href="#portfolyo">Portfolyo</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">Grafik Tasarımcı &amp; Yaratıcı Direktör</p>
+      <h1 class="hero-title">
+        Tasarım ile<br />
+        <em>hikaye</em> anlatıyorum.
+      </h1>
+      <p class="hero-desc">
+        Markaları görsel kimliğe dönüştürüyor, fikirleri güçlü tasarımlarla hayata geçiriyorum.
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolyo" class="btn btn-primary">Çalışmalarım</a>
+        <a href="#iletisim" class="btn btn-ghost">İletişime Geç</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card card-1">
+        <div class="card-dot" style="background:#FF6B6B"></div>
+        <span>Brand Identity</span>
+      </div>
+      <div class="hero-card card-2">
+        <div class="card-dot" style="background:#6BCB77"></div>
+        <span>UI / UX</span>
+      </div>
+      <div class="hero-card card-3">
+        <div class="card-dot" style="background:#4D96FF"></div>
+        <span>Motion Design</span>
+      </div>
+      <div class="hero-img-wrap">
+        <div class="hero-img-placeholder"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HAKKIMDA -->
+  <section class="about section" id="hakkimda">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder"></div>
+            <div class="about-badge">
+              <span class="badge-num">5+</span>
+              <span class="badge-text">Yıl Deneyim</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="section-tag">Hakkımda</p>
+          <h2 class="section-title">Merhaba, ben Sena</h2>
+          <p class="about-text">
+            5 yılı aşkın süredir marka kimliği, dijital tasarım ve yaratıcı direktörlük alanlarında çalışıyorum.
+            Minimalist estetik ile güçlü konseptleri birleştirerek markalar için unutulmaz görsel deneyimler yaratıyorum.
+          </p>
+          <p class="about-text">
+            Her projeyi bir hikaye olarak görüyor ve o hikayeyi en doğru görsel dille aktarmayı hedefliyorum.
+          </p>
+          <div class="skills">
+            <span class="skill">Brand Identity</span>
+            <span class="skill">Logo Tasarım</span>
+            <span class="skill">UI / UX</span>
+            <span class="skill">Tipografi</span>
+            <span class="skill">İllüstrasyon</span>
+            <span class="skill">Motion Design</span>
+            <span class="skill">Ambalaj Tasarımı</span>
+            <span class="skill">Sosyal Medya</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLYO -->
+  <section class="portfolio section" id="portfolyo">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Portfolyo</p>
+        <h2 class="section-title">Seçili Çalışmalar</h2>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Tümü</button>
+        <button class="filter-btn" data-filter="brand">Marka</button>
+        <button class="filter-btn" data-filter="ui">UI / UX</button>
+        <button class="filter-btn" data-filter="print">Baskı</button>
+        <button class="filter-btn" data-filter="motion">Motion</button>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item" data-cat="brand">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+            <div class="portfolio-overlay">
+              <h3>Luna Coffee</h3>
+              <p>Marka Kimliği</p>
+            </div>
+            <div class="p-shape p-circle" style="background:#e8c547; width:120px; height:120px; top:30%; left:50%; transform:translate(-50%,-50%);"></div>
+            <div class="p-shape p-rect" style="background:#e8c547; width:60px; height:8px; bottom:25%; left:50%; transform:translateX(-50%);"></div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Luna Coffee</h3>
+            <span>Marka Kimliği &amp; Ambalaj</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item large" data-cat="ui">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #0f3460, #533483);">
+            <div class="portfolio-overlay">
+              <h3>Bloom App</h3>
+              <p>UI / UX Tasarım</p>
+            </div>
+            <div class="p-shape" style="background:rgba(255,255,255,0.1); width:160px; height:280px; border-radius:24px; top:50%; left:50%; transform:translate(-50%,-50%); border:2px solid rgba(255,255,255,0.2);"></div>
+            <div class="p-shape" style="background:#ff6b6b; width:40px; height:40px; border-radius:50%; top:35%; left:50%; transform:translate(-50%,-50%);"></div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Bloom App</h3>
+            <span>Mobil UI / UX Tasarımı</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="print">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #f5f0e8, #e8dcc8);">
+            <div class="portfolio-overlay">
+              <h3>Natura Dergi</h3>
+              <p>Baskı Tasarım</p>
+            </div>
+            <div class="p-shape" style="background:#2c2c2c; width:110px; height:150px; top:50%; left:50%; transform:translate(-50%,-50%); border-radius:4px;"></div>
+            <div class="p-shape" style="background:#c17a3a; width:60px; height:4px; top:38%; left:50%; transform:translateX(-50%);"></div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Natura Dergi</h3>
+            <span>Editöryal &amp; Baskı Tasarımı</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="brand">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #2d6a4f, #1b4332);">
+            <div class="portfolio-overlay">
+              <h3>Verde Studio</h3>
+              <p>Logo &amp; Marka</p>
+            </div>
+            <div class="p-shape" style="background:#74c69d; width:80px; height:80px; clip-path:polygon(50% 0%,100% 100%,0% 100%); top:30%; left:50%; transform:translate(-50%,-50%);"></div>
+            <div class="p-shape" style="background:#74c69d; width:80px; height:80px; clip-path:polygon(50% 0%,100% 100%,0% 100%); top:60%; left:50%; transform:translate(-50%,-50%) rotate(180deg);"></div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Verde Studio</h3>
+            <span>Logo &amp; Marka Kimliği</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item large" data-cat="motion">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #212121, #424242);">
+            <div class="portfolio-overlay">
+              <h3>Pulse Motion</h3>
+              <p>Motion Design</p>
+            </div>
+            <div class="motion-rings">
+              <div class="ring ring-1"></div>
+              <div class="ring ring-2"></div>
+              <div class="ring ring-3"></div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Pulse Motion</h3>
+            <span>Motion Design &amp; Animasyon</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="ui">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #ffecd2, #fcb69f);">
+            <div class="portfolio-overlay">
+              <h3>Sakura E-Ticaret</h3>
+              <p>Web Tasarım</p>
+            </div>
+            <div class="p-shape" style="background:rgba(255,255,255,0.7); width:140px; height:90px; border-radius:8px; top:40%; left:50%; transform:translate(-50%,-50%);"></div>
+            <div class="p-shape" style="background:#e63946; width:50px; height:16px; border-radius:4px; top:60%; left:50%; transform:translateX(-50%);"></div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Sakura E-Ticaret</h3>
+            <span>Web &amp; Mobil UI Tasarımı</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-num" data-target="80">0</span><span class="stat-plus">+</span>
+          <p>Tamamlanan Proje</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="45">0</span><span class="stat-plus">+</span>
+          <p>Mutlu Müşteri</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+          <p>Yıl Deneyim</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="12">0</span><span class="stat-plus"></span>
+          <p>Ödül &amp; Mansiyon</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog section" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Blog</p>
+        <h2 class="section-title">Son Yazılar</h2>
+        <a href="blog.html" class="btn btn-ghost btn-sm">Tümünü Gör →</a>
+      </div>
+
+      <div class="blog-grid">
+
+        <a href="blog-post.html" class="blog-card featured">
+          <div class="blog-img" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+            <div class="blog-cat">Tasarım Düşüncesi</div>
+            <div class="b-shape" style="background:rgba(255,255,255,0.1); width:200px; height:200px; border-radius:50%; position:absolute; top:-50px; right:-50px;"></div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span class="blog-date">15 Mart 2026</span>
+              <span class="blog-read">6 dk okuma</span>
+            </div>
+            <h3>Minimalizm Bir Trend mi, Yoksa Tasarım Felsefesi mi?</h3>
+            <p>Minimalizm, son yıllarda tasarım dünyasında sıkça tartışılan bir kavram. Peki gerçekten bir trend mi yoksa köklü bir estetik felsefe mi?</p>
+            <span class="blog-link">Devamını Oku →</span>
+          </div>
+        </a>
+
+        <a href="blog-post.html" class="blog-card">
+          <div class="blog-img" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+            <div class="blog-cat">Renk Teorisi</div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span class="blog-date">8 Mart 2026</span>
+              <span class="blog-read">4 dk okuma</span>
+            </div>
+            <h3>Renk Psikolojisi: Markalar Rengi Nasıl Seçmeli?</h3>
+            <p>Renklerin insan psikolojisi üzerindeki etkisi ve marka kimliği oluştururken doğru rengi seçmenin yolları.</p>
+            <span class="blog-link">Devamını Oku →</span>
+          </div>
+        </a>
+
+        <a href="blog-post.html" class="blog-card">
+          <div class="blog-img" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+            <div class="blog-cat">Tipografi</div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span class="blog-date">1 Mart 2026</span>
+              <span class="blog-read">5 dk okuma</span>
+            </div>
+            <h3>Tipografi Seçimi: Font, Sadece Font Değildir</h3>
+            <p>Doğru font seçimi bir tasarımı nasıl güçlendirir? Serif, sans-serif ve display fontların kullanım alanları.</p>
+            <span class="blog-link">Devamını Oku →</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section class="contact section" id="iletisim">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <p class="section-tag">İletişim</p>
+          <h2 class="section-title">Birlikte bir şeyler <em>üretelim.</em></h2>
+          <p class="contact-desc">
+            Yeni bir proje mi planlıyorsunuz? Markanızı yenilemeyi mi düşünüyorsunuz?
+            Benimle iletişime geçin, hayalinizdeki tasarımı gerçeğe dönüştürelim.
+          </p>
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="c-icon">✉</span>
+              <span>sena@senasaglam.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="c-icon">📍</span>
+              <span>İstanbul, Türkiye</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link">Behance</a>
+            <a href="#" class="social-link">Dribbble</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">LinkedIn</a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label>Adınız</label>
+              <input type="text" placeholder="Adınız Soyadınız" required />
+            </div>
+            <div class="form-group">
+              <label>E-posta</label>
+              <input type="email" placeholder="ornek@mail.com" required />
+            </div>
+            <div class="form-group">
+              <label>Proje Türü</label>
+              <select>
+                <option>Marka Kimliği</option>
+                <option>Logo Tasarım</option>
+                <option>UI / UX</option>
+                <option>Baskı Tasarımı</option>
+                <option>Motion Design</option>
+                <option>Diğer</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Mesajınız</label>
+              <textarea rows="4" placeholder="Projeniz hakkında kısaca bilgi verin..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Mesaj Gönder</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="index.html" class="nav-logo">senasaglam<span>.</span></a>
+        <p class="footer-copy">© 2026 Sena Sağlam. Tüm hakları saklıdır.</p>
+        <div class="footer-links">
+          <a href="blog.html">Blog</a>
+          <a href="#iletisim">İletişim</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
